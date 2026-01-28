@@ -1,0 +1,1 @@
+mongodb+srv://shahadashazz9_db_user:gd1gKXR3GiVJMvI6@cluster0.y86ayie.mongodb.net/expenseDB
